@@ -1,4 +1,4 @@
-<img src="profile.jpg" alt="Dr. Philip O. Onyango, PhD" width="150" style="border-radius: 50%;" />
+<img src="profile.jpg" alt="Dr. Philip O. Onyango, PhD" width="160" style="border-radius: 50%;" />
 
 # **Dr. Philip O. Onyango, PhD**
 ### Data Analytics and Research Portfolio
