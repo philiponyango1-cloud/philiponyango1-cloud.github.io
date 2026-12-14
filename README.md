@@ -1,2 +1,70 @@
-# philiponyango1-cloud.github.io
-Data Analytics and Research Portfolio — Dr. Philip O. Onyango, PhD (BSc, MSc, PhD) Data analyst|Researcher|Scientific Data Analyst||Palynologist
+<img src="profile.jpg" alt="Dr. Philip O. Onyango, PhD" width="150" style="border-radius: 50%;" />
+
+# **Dr. Philip O. Onyango, PhD**
+### Data Analytics and Research Portfolio
+**BSc (Chemistry & Botany) • MSc • PhD (Botany–Palynology)**  
+*Data Analyst | Researcher | Scientific Data Analyst | Palynologist*
+
+Data Analyst and Palynologist with a strong foundation in quantitative research, statistical modeling, and exploratory data analysis. Experienced in translating complex biological, environmental, and business datasets into actionable insights.
+
+---
+
+## Skills & Tools
+* **Programming & Statistical Computing:** Python (Pandas, NumPy, SciPy, Scikit-Learn), R
+* **Data Visualization & BI:** Power BI, Tableau, OriginLab, Matplotlib, Seaborn, ggplot2
+* **Databases & Data Management:** SQL, Microsoft Excel (Advanced), Data Cleaning & ETL
+* **Analytical & Research Methods:** Statistical Modeling, RFM & Customer Segmentation, Hypothesis Testing, Multivariate Analysis, Time Series Forecasting, Financial & Workforce Analytics, Palynological & Botanical Data Analysis
+
+---
+
+## Education
+* **PhD in Botany (Palynology)** — Maseno University, Kenya
+* **MSc in Botany** — Maseno University, Kenya
+* **BSc in Chemistry and Botany** — Maseno University, Kenya
+
+---
+
+## Projects
+
+### 1. Power BI Sales Performance Analytics
+`Power BI` `DAX` `Data Visualization` `Business Intelligence`
+* Designed interactive Power BI dashboards tracking revenue growth, regional sales trends, and product category performance.
+* Built DAX measures for YoY growth, profit margins, and KPI target variance.
+* Delivered executive-ready visual reports to support commercial decision-making.
+* [View Repository on GitHub →](https://github.com)
+
+### 2. SQL Retail Customer Analytics
+`SQL` `Data Cleaning` `Cohort Analysis` `Customer Insights`
+* Queried and aggregated multi-table retail transaction databases using complex joins, CTEs, and window functions.
+* Analyzed purchasing frequency, basket size, and customer retention cohorts.
+* Translated SQL query outputs into actionable recommendations for customer engagement.
+* [View Repository on GitHub →](https://github.com)
+
+### 3. Retail Customer Analytics (Python)
+`Python` `Pandas` `Matplotlib` `RFM Analysis` `Customer Segmentation`
+* Conducted end-to-end data cleaning, exploratory data analysis (EDA), and RFM segmentation on retail customer data.
+* Identified high-value customer segments and churn-risk profiles using Python.
+* Built visual summaries and an executive dashboard highlighting retention opportunities.
+* [View Repository on GitHub →](https://github.com)
+
+### 4. Financial Performance & Profitability Analytics
+`Financial Analysis` `Python / Excel` `Profitability Modeling` `KPI Tracking`
+* Evaluated revenue streams, operating expenses, gross margins, and net profitability across business units.
+* Performed variance analysis and cost-driver breakdowns to pinpoint margin improvement levers.
+* Summarized financial health indicators into clear management visuals.
+* [View Repository on GitHub →](https://github.com)
+
+### 5. HR Workforce Analytics
+`Python` `Statistical Modeling` `People Analytics` `Data Visualization`
+* Investigated employee turnover, retention patterns, and workforce demographics across staff records.
+* Applied statistical analysis in Python to identify key drivers of employee attrition.
+* Created visual workforce reports to guide HR retention and planning strategies.
+* [View Repository on GitHub →](https://github.com)
+
+---
+
+## Contact
+* **Email:** [philiponyango1@gmail.com](mailto:philiponyango1@gmail.com)
+* **Phone:** [+254 723 551 914](tel:+254723551914)
+* **WhatsApp:** [Chat on WhatsApp (+254 723 551 914)](https://wa.me)
+* **GitHub:** [https://github.com](https://github.com)
