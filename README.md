@@ -69,5 +69,5 @@ Data Analyst and Palynologist with a strong foundation in quantitative research,
 * **Email:** [philiponyango1@gmail.com](mailto:philiponyango1@gmail.com)
 * **Phone:** [+254 723 551 914](tel:+254723551914)
 * **WhatsApp:** [Chat on WhatsApp (+254 723 551 914)](https://wa.me)
-* **GitHub:** [https://github.com/philiponyango1-cloud](https://github.com/philiponyango1-cloud)
+
 * **Melissopalynology & Honey Authentication Portfolio:** [https://philiponyango1-cloud.github.io/Melissopalynology-portfolio-Honey-authentication-Kenya/](https://philiponyango1-cloud.github.io/Melissopalynology-portfolio-Honey-authentication-Kenya/)
