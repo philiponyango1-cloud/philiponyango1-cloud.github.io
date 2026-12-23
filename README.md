@@ -33,35 +33,35 @@ Data Analyst and Palynologist with a strong foundation in quantitative research,
 * Designed interactive Power BI dashboards tracking revenue growth, regional sales trends, and product category performance.
 * Built DAX measures for YoY growth, profit margins, and KPI target variance.
 * Delivered executive-ready visual reports to support commercial decision-making.
-* [View Repository on GitHub →](https://github.com)
+* [View Repository on GitHub →](https://github.com/philiponyango1-cloud/portfolio1-power-bi-sales-performance)
 
 ### 2. SQL Retail Customer Analytics
 `SQL` `Data Cleaning` `Cohort Analysis` `Customer Insights`
 * Queried and aggregated multi-table retail transaction databases using complex joins, CTEs, and window functions.
 * Analyzed purchasing frequency, basket size, and customer retention cohorts.
 * Translated SQL query outputs into actionable recommendations for customer engagement.
-* [View Live Project on GitHub Pages →](https://github.io)
+* [View Repository on GitHub →](https://github.com/philiponyango1-cloud/portfolio2-sql-retail-customer-analytics)
 
 ### 3. Retail Customer Analytics (Python)
 `Python` `Pandas` `Matplotlib` `RFM Analysis` `Customer Segmentation`
 * Conducted end-to-end data cleaning, exploratory data analysis (EDA), and RFM segmentation on retail customer data.
 * Identified high-value customer segments and churn-risk profiles using Python.
 * Built visual summaries and an executive dashboard highlighting retention opportunities.
-* [View Repository on GitHub →](https://github.com)
+* [View Repository on GitHub →](https://github.com/philiponyango1-cloud/portfolio3-retail-customer-analytics)
 
 ### 4. Financial Performance & Profitability Analytics
 `Financial Analysis` `Python / Excel` `Profitability Modeling` `KPI Tracking`
 * Evaluated revenue streams, operating expenses, gross margins, and net profitability across business units.
 * Performed variance analysis and cost-driver breakdowns to pinpoint margin improvement levers.
 * Summarized financial health indicators into clear management visuals.
-* [View Repository on GitHub →](https://github.com)
+* [View Repository on GitHub →](https://github.com/philiponyango1-cloud/portfolio4-financial-performance-profitability-analytics)
 
 ### 5. HR Workforce Analytics
 `Python` `Statistical Modeling` `People Analytics` `Data Visualization`
 * Investigated employee turnover, retention patterns, and workforce demographics across staff records.
 * Applied statistical analysis in Python to identify key drivers of employee attrition.
 * Created visual workforce reports to guide HR retention and planning strategies.
-* [View Repository on GitHub →](https://github.com)
+* [View Repository on GitHub →](https://github.com/philiponyango1-cloud/portfolio5-hr-workforce-analytics)
 
 ---
 
@@ -69,5 +69,5 @@ Data Analyst and Palynologist with a strong foundation in quantitative research,
 * **Email:** [philiponyango1@gmail.com](mailto:philiponyango1@gmail.com)
 * **Phone:** [+254 723 551 914](tel:+254723551914)
 * **WhatsApp:** [Chat on WhatsApp (+254 723 551 914)](https://wa.me)
-* **GitHub:** [https://github.com](https://github.com)
+* **GitHub:** [https://github.com/philiponyango1-cloud](https://github.com/philiponyango1-cloud)
 * **Melissopalynology & Honey Authentication Portfolio:** [https://philiponyango1-cloud.github.io/Melissopalynology-portfolio-Honey-authentication-Kenya/](https://philiponyango1-cloud.github.io/Melissopalynology-portfolio-Honey-authentication-Kenya/)
