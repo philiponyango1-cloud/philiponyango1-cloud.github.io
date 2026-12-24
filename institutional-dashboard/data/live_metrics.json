@@ -1,0 +1,23 @@
+{
+  "last_updated": "2026-12-25 01:03 EAT",
+  "kpis": {
+    "active_beneficiaries": 1545,
+    "compliance_rate": "98.7%",
+    "pending_approvals": 15
+  },
+  "departments": [
+    "Operations",
+    "Finance & Grants",
+    "Field Programs",
+    "Administration"
+  ],
+  "budget_utilization": [
+    79,
+    91,
+    80,
+    65
+  ],
+  "alerts": [
+    "Finance & Grants budget utilization is at 91% (Threshold: 85%)"
+  ]
+}
