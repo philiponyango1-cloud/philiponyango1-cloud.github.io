@@ -221,3 +221,37 @@
       const deltaApprovals = Math.floor(Math.random() * 3) - 1;
       currentData.kpis.pending_approvals = Math.max(1, currentData.kpis.pending_approvals + deltaApprovals);
 
+            currentData.budget_utilization = currentData.budget_utilization.map(val => {
+        const shift = Math.floor(Math.random() * 5) - 2;
+        return Math.min(96, Math.max(55, val + shift));
+      });
+
+      renderUI(currentData, 'Live Feed');
+    }
+
+    function toggleStream() {
+      isStreaming = !isStreaming;
+      const btn = document.getElementById('stream-toggle');
+      btn.textContent = isStreaming ? 'Live Stream: ON' : 'Live Stream: PAUSED';
+      btn.classList.toggle('active', isStreaming);
+      if (!isStreaming) fetchGitHubSnapshot();
+    }
+
+    function downloadPdfReport() {
+      const wasStreaming = isStreaming;
+      if (wasStreaming) toggleStream();
+      setTimeout(() => {
+        window.print();
+        if (wasStreaming) toggleStream();
+      }, 200);
+    }
+
+    renderUI(currentData, 'Live Feed');
+    fetchGitHubSnapshot();
+    setInterval(simulateLiveTick, 5000);
+    setInterval(fetchGitHubSnapshot, 30000);
+  </script>
+</body>
+</html>
+
+
