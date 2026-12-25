@@ -11,7 +11,7 @@ Data Analyst and Palynologist with a strong foundation in quantitative research,
 
 ---
 
-- **Live Interactive Demo:** [Launch Live Dashboard](https:// philiponyango1-cloud.github.io/institutional-dashboard/)
+- **Live Interactive Demo:** [Launch Live Dashboard](https://philiponyango1-cloud.github.io/institutional-dashboard/)
 - **Pipeline Status:** ![Auto-Update Status](https:// https://github.com)
 
 
