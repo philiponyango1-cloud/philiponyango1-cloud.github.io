@@ -1,70 +1,162 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Institutional Analytics Micro-SaaS Demo</title>
-  <script src="https://jsdelivr.net"></script>
-  <style>
-    body { font-family: system-ui, sans-serif; background: #f4f6f9; color: #1e293b; margin: 0; padding: 20px; }
-    .container { max-width: 900px; margin: auto; }
-    .nav { margin-bottom: 12px; }
-    .nav a { color: #2563eb; text-decoration: none; font-size: 0.9rem; font-weight: 600; }
-    .header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
-    .badge { background: #dcfce7; color: #166534; padding: 6px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 20px 0; }
-    .card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
-    .card h3 { margin: 0 0 8px; font-size: 0.9rem; color: #64748b; }
-    .card p { margin: 0; font-size: 1.8rem; font-weight: 700; }
-    .alert { background: #fef3c7; border-left: 4px solid #f59e0b; padding: 12px 16px; border-radius: 6px; margin-bottom: 20px; }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <div class="nav"><a href="../">← Back to Main Data Analytics Portfolio</a></div>
-    <div class="header">
-      <h1>Institutional Operations Dashboard</h1>
-      <span class="badge" id="updated">Loading live status...</span>
-    </div>
-
-    <div class="grid">
-      <div class="card"><h3>Active Records</h3><p id="kpi-cases">--</p></div>
-      <div class="card"><h3>Compliance Rate</h3><p id="kpi-compliance">--</p></div>
-      <div class="card"><h3>Pending Approvals</h3><p id="kpi-pending">--</p></div>
-    </div>
-
-    <div class="alert" id="alert-box">Checking automated threshold alerts...</div>
-
-    <div class="card">
-      <h3>Department Budget Utilization (%)</h3>
-      <canvas id="budgetChart" height="110"></canvas>
-    </div>
-  </div>
-
   <script>
-    fetch('./data/live_metrics.json?t=' + Date.now())
-      .then(res => res.json())
-      .then(data => {
-        document.getElementById('updated').textContent = 'Auto-Updated: ' + data.last_updated;
-        document.getElementById('kpi-cases').textContent = data.kpis.active_beneficiaries.toLocaleString();
-        document.getElementById('kpi-compliance').textContent = data.kpis.compliance_rate;
-        document.getElementById('kpi-pending').textContent = data.kpis.pending_approvals;
-        document.getElementById('alert-box').innerHTML = '<strong>Automated Monitor:</strong> ' + data.alerts.join(' | ');
+    const chartEnhancementsPlugin = {
+      id: 'chartEnhancements',
+      afterDatasetsDraw(chart) {
+        const { ctx, chartArea: { left, right }, scales: { y } } = chart;
 
-        new Chart(document.getElementById('budgetChart'), {
+        // 1. Draw dashed 85% Alert Limit line
+        const yPos = y.getPixelForValue(85);
+        ctx.save();
+        ctx.beginPath();
+        ctx.setLineDash([6, 4]);
+        ctx.lineWidth = 2;
+        ctx.strokeStyle = '#f59e0b';
+        ctx.moveTo(left, yPos);
+        ctx.lineTo(right, yPos);
+        ctx.stroke();
+        ctx.fillStyle = '#b45309';
+        ctx.font = 'bold 11px system-ui, sans-serif';
+        ctx.fillText('85% Alert Limit', right - 84, yPos - 6);
+
+        // 2. Draw bold percentage labels directly above each bar
+        const meta = chart.getDatasetMeta(0);
+        ctx.fillStyle = '#0f172a';
+        ctx.font = 'bold 13px system-ui, sans-serif';
+        ctx.textAlign = 'center';
+        meta.data.forEach((bar, index) => {
+          const val = chart.data.datasets[0].data[index];
+          ctx.fillText(val + '%', bar.x, bar.y - 8);
+        });
+        ctx.restore();
+      }
+    };
+
+    // Built-in initial data so dashboard never hangs at 0
+    let currentData = {
+      kpis: {
+        active_beneficiaries: 1475,
+        compliance_rate: "98.7%",
+        pending_approvals: 13
+      },
+      departments: ["Operations", "Finance & Grants", "Field Programs", "Administration"],
+      budget_utilization: [72, 74, 65, 86]
+    };
+
+    let chartInstance = null;
+    let isStreaming = true;
+
+    function getEatTimestamp() {
+      return new Date().toLocaleTimeString('en-KE', {
+        timeZone: 'Africa/Nairobi',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit'
+      }) + ' EAT';
+    }
+
+    function renderUI(data, labelPrefix) {
+      document.getElementById('updated').textContent = labelPrefix + ': ' + getEatTimestamp();
+      document.getElementById('kpi-cases').textContent = data.kpis.active_beneficiaries.toLocaleString();
+      document.getElementById('kpi-compliance').textContent = data.kpis.compliance_rate;
+      document.getElementById('kpi-pending').textContent = data.kpis.pending_approvals;
+
+      const alerts = data.departments
+        .map((dept, i) => data.budget_utilization[i] > 85
+          ? `${dept} budget utilization is at ${data.budget_utilization[i]}% (Threshold: 85%)`
+          : null)
+        .filter(Boolean);
+
+      document.getElementById('alert-box').innerHTML = alerts.length
+        ? '<strong>⚠️ Live Threshold Alert:</strong> ' + alerts.join(' | ')
+        : '<strong>Automated Monitor:</strong> All departments operating within normal budget thresholds.';
+
+      const colors = data.budget_utilization.map(v => v > 85 ? '#ef4444' : '#2563eb');
+
+      if (!chartInstance) {
+        chartInstance = new Chart(document.getElementById('budgetChart'), {
           type: 'bar',
+          plugins: [chartEnhancementsPlugin],
           data: {
             labels: data.departments,
             datasets: [{
               label: 'Budget Used (%)',
               data: data.budget_utilization,
-              backgroundColor: data.budget_utilization.map(v => v > 85 ? '#ef4444' : '#2563eb'),
-              borderRadius: 6
+              backgroundColor: colors,
+              borderRadius: 12,
+              borderSkipped: false,
+              barPercentage: 0.55
             }]
           },
-          options: { scales: { y: { beginAtZero: true, max: 100 } } }
+          options: {
+            plugins: { legend: { display: false } },
+            scales: {
+              y: { beginAtZero: true, max: 115, display: false },
+              x: { grid: { display: false }, ticks: { font: { weight: '600', size: 12 }, color: '#334155' } }
+            }
+          }
         });
+      } else {
+        chartInstance.data.datasets[0].data = data.budget_utilization;
+        chartInstance.data.datasets[0].backgroundColor = colors;
+        chartInstance.update();
+      }
+    }
+
+    function fetchGitHubSnapshot() {
+      fetch('./data/live_metrics.json?t=' + Date.now())
+        .then(res => res.json())
+        .then(data => {
+          currentData = data;
+          renderUI(currentData, isStreaming ? 'Live Feed' : 'GitHub Sync');
+        })
+        .catch(() => {
+          renderUI(currentData, isStreaming ? 'Live Feed' : 'Offline Snapshot');
+        });
+    }
+
+    function simulateLiveTick() {
+      if (!isStreaming || !currentData) return;
+
+      const deltaRecords = Math.floor(Math.random() * 5) - 1;
+      currentData.kpis.active_beneficiaries = Math.max(1200, currentData.kpis.active_beneficiaries + deltaRecords);
+
+      const currentCompliance = parseFloat(currentData.kpis.compliance_rate);
+      const newCompliance = Math.min(99.9, Math.max(92.0, currentCompliance + (Math.random() * 0.4 - 0.2)));
+      currentData.kpis.compliance_rate = newCompliance.toFixed(1) + '%';
+
+      const deltaApprovals = Math.floor(Math.random() * 3) - 1;
+      currentData.kpis.pending_approvals = Math.max(1, currentData.kpis.pending_approvals + deltaApprovals);
+
+      currentData.budget_utilization = currentData.budget_utilization.map(val => {
+        const shift = Math.floor(Math.random() * 5) - 2;
+        return Math.min(96, Math.max(55, val + shift));
       });
+
+      renderUI(currentData, 'Live Feed');
+    }
+
+    function toggleStream() {
+      isStreaming = !isStreaming;
+      const btn = document.getElementById('stream-toggle');
+      btn.textContent = isStreaming ? 'Live Stream: ON' : 'Live Stream: PAUSED';
+      btn.classList.toggle('active', isStreaming);
+      if (!isStreaming) fetchGitHubSnapshot();
+    }
+
+    function downloadPdfReport() {
+      const wasStreaming = isStreaming;
+      if (wasStreaming) toggleStream();
+      setTimeout(() => {
+        window.print();
+        if (wasStreaming) toggleStream();
+      }, 200);
+    }
+
+    // Render immediately, then sync with GitHub Actions JSON
+    renderUI(currentData, 'Live Feed');
+    fetchGitHubSnapshot();
+    setInterval(simulateLiveTick, 5000);
+    setInterval(fetchGitHubSnapshot, 30000);
   </script>
 </body>
 </html>
