@@ -11,9 +11,9 @@ Data Analyst and Palynologist with a strong foundation in quantitative research,
 
 ---
 
-## 🚀 Live Micro-SaaS Showcase: Automated Institutional KPI Dashboard
-- **Live Interactive Demo:** [Launch Live Dashboard](https://philiponyango1-cloud.github.io/institutional-dashboard/)
+- **Live Interactive Demo:** [Launch Live Dashboard](https://github.io)
 - **Pipeline Status:** ![Auto-Update Status](https://github.com)
+
 - **Tech Stack:** Python, GitHub Actions (Automated ETL), JSON API, Chart.js, GitHub Pages
 - **Overview:** End-to-end automated analytics pipeline that ingests institutional operational metrics, monitors department budget thresholds, triggers automated alerts, and refreshes an executive dashboard every 6 hours without manual intervention.
 
