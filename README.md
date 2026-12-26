@@ -54,12 +54,42 @@ Data Analyst and Palynologist with a strong foundation in quantitative research,
 * Delivered executive-ready visual reports to support commercial decision-making.
 * [View Repository on GitHub →](https://github.com/philiponyango1-cloud/portfolio1-power-bi-sales-performance)
 
+<!-- AUTO-GRID-START -->
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/portfolio1-power-bi-sales-performance/main/Screenshots/01-sales-performance-overview.png" alt="Sales Performance Overview" width="100%">
+      <br><sub><b>Figure 1:</b> Sales Performance Overview</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/portfolio1-power-bi-sales-performance/main/Screenshots/02-detailed-performance-analysis.png" alt="Detailed Performance Analysis" width="100%">
+      <br><sub><b>Figure 2:</b> Detailed Performance Analysis</sub>
+    </td>
+  </tr>
+</table>
+<!-- AUTO-GRID-END -->
+
 ### 3. SQL Retail Customer Analytics
 `SQL` `Data Cleaning` `Cohort Analysis` `Customer Insights`
 * Queried and aggregated multi-table retail transaction databases using complex joins, CTEs, and window functions.
 * Analyzed purchasing frequency, basket size, and customer retention cohorts.
 * Translated SQL query outputs into actionable recommendations for customer engagement.
 * [View Repository on GitHub →](https://github.com/philiponyango1-cloud/portfolio2-sql-retail-customer-analytics)
+
+<!-- AUTO-GRID-START -->
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/portfolio2-sql-retail-customer-analytics/main/Portfolio2_SQL_Retail_Customer_Analytics/screenshots/01_tables_created_pgadmin.png" alt="Tables Created Pgadmin" width="100%">
+      <br><sub><b>Figure 1:</b> Tables Created Pgadmin</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/portfolio2-sql-retail-customer-analytics/main/Portfolio2_SQL_Retail_Customer_Analytics/screenshots/02_rfm_segment_summary.png" alt="Rfm Segment Summary" width="100%">
+      <br><sub><b>Figure 2:</b> Rfm Segment Summary</sub>
+    </td>
+  </tr>
+</table>
+<!-- AUTO-GRID-END -->
 
 ### 4. Retail Customer Analytics (Python)
 `Python` `Pandas` `Matplotlib` `RFM Analysis` `Customer Segmentation`
@@ -68,12 +98,42 @@ Data Analyst and Palynologist with a strong foundation in quantitative research,
 * Built visual summaries and an executive dashboard highlighting retention opportunities.
 * [View Repository on GitHub →](https://github.com/philiponyango1-cloud/portfolio3-retail-customer-analytics)
 
+<!-- AUTO-GRID-START -->
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/portfolio3-retail-customer-analytics/main/outputs/dashboard/portfolio3_executive_customer_dashboard.png" alt="Portfolio3 Executive Customer Dashboard" width="100%">
+      <br><sub><b>Figure 1:</b> Portfolio3 Executive Customer Dashboard</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/portfolio3-retail-customer-analytics/main/outputs/retention/visualizations/01_customer_distribution_by_retention_risk.png" alt="Customer Distribution By Retention Risk" width="100%">
+      <br><sub><b>Figure 2:</b> Customer Distribution By Retention Risk</sub>
+    </td>
+  </tr>
+</table>
+<!-- AUTO-GRID-END -->
+
 ### 5. Financial Performance & Profitability Analytics
 `Financial Analysis` `Python / Excel` `Profitability Modeling` `KPI Tracking`
 * Evaluated revenue streams, operating expenses, gross margins, and net profitability across business units.
 * Performed variance analysis and cost-driver breakdowns to pinpoint margin improvement levers.
 * Summarized financial health indicators into clear management visuals.
 * [View Repository on GitHub →](https://github.com/philiponyango1-cloud/portfolio4-financial-performance-profitability-analytics)
+
+<!-- AUTO-GRID-START -->
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/portfolio4-financial-performance-profitability-analytics/main/outputs/dashboard/portfolio4_executive_financial_dashboard.png" alt="Portfolio4 Executive Financial Dashboard" width="100%">
+      <br><sub><b>Figure 1:</b> Portfolio4 Executive Financial Dashboard</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/portfolio4-financial-performance-profitability-analytics/main/outputs/dashboard/portfolio4_final_executive_dashboard.png" alt="Portfolio4 Final Executive Dashboard" width="100%">
+      <br><sub><b>Figure 2:</b> Portfolio4 Final Executive Dashboard</sub>
+    </td>
+  </tr>
+</table>
+<!-- AUTO-GRID-END -->
 
 ### 6. HR Workforce Analytics
 `Python` `Statistical Modeling` `People Analytics` `Data Visualization`
@@ -82,12 +142,39 @@ Data Analyst and Palynologist with a strong foundation in quantitative research,
 * Created visual workforce reports to guide HR retention and planning strategies.
 * [View Repository on GitHub →](https://github.com/philiponyango1-cloud/portfolio5-hr-workforce-analytics)
 
+<!-- AUTO-GRID-START -->
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/portfolio5-hr-workforce-analytics/main/outputs/dashboard/portfolio5_executive_hr_dashboard.png" alt="Portfolio5 Executive Hr Dashboard" width="100%">
+      <br><sub><b>Figure 1:</b> Portfolio5 Executive Hr Dashboard</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/portfolio5-hr-workforce-analytics/main/outputs/dashboard/portfolio5_tableau_executive_hr_dashboard.png" alt="Portfolio5 Tableau Executive Hr Dashboard" width="100%">
+      <br><sub><b>Figure 2:</b> Portfolio5 Tableau Executive Hr Dashboard</sub>
+    </td>
+  </tr>
+</table>
+<!-- AUTO-GRID-END -->
+
 ### 7. Field Survey & Research Data Cleaning Pipeline
 `Python` `pandas` `NumPy` `Matplotlib` `GitHub Actions` `Data Quality & ETL`
 * Built an end-to-end automated **Python (pandas)** cleaning pipeline transforming **1,060 raw field survey records** into **1,000 verified, analysis-ready rows**.
 * Engineered deduplication, **Title Case** name normalization, regex unit extraction, outlier filtering, automated `assert` validation, and **GitHub Actions** CI/CD execution.
 * [View Repository & Audit Chart →](https://github.com/philiponyango1-cloud/survey-research-data-cleaning)
 * [Inspect Cleaned Dataset (CSV) →](https://github.com/philiponyango1-cloud/survey-research-data-cleaning/blob/main/cleaned_field_survey.csv)
+
+<!-- AUTO-GRID-START -->
+<table>
+  <tr>
+    <td width="80%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/survey-research-data-cleaning/main/cleaning_audit_chart.png" alt="Cleaning Audit Chart" width="100%">
+      <br><sub><b>Figure 1:</b> Cleaning Audit Chart</sub>
+    </td>
+  </tr>
+</table>
+<!-- AUTO-GRID-END -->
+
 ### 8. WASH & Public Health Survey Questionnaire Analysis (50-Item Pipeline)
 
 `Python` `Statsmodels` `Scikit-Learn` `Seaborn` `KoboToolbox XLSForm` `GitHub Actions`
@@ -99,6 +186,22 @@ Built an end-to-end 50-question WASH & Public Health survey pipeline transformin
 
 
 
+
+
+<!-- AUTO-GRID-START -->
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/questionnaire-analysis-wash-public-health/main/reports/figures/01_likert_diverging_bars.png" alt="Likert Diverging Bars" width="100%">
+      <br><sub><b>Figure 1:</b> Likert Diverging Bars</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/questionnaire-analysis-wash-public-health/main/reports/figures/02_diarrhea_odds_ratios.png" alt="Diarrhea Odds Ratios" width="100%">
+      <br><sub><b>Figure 2:</b> Diarrhea Odds Ratios</sub>
+    </td>
+  </tr>
+</table>
+<!-- AUTO-GRID-END -->
 
 ---
 
