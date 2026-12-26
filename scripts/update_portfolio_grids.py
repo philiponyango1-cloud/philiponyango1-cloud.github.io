@@ -4,7 +4,7 @@ import requests
 
 USERNAME = "philiponyango1-cloud"
 README_PATH = "README.md"
-IMG_EXTS = (".png", ".jpg", ".jpeg", ".webp")
+IMG_EXTS = (".png", ".jpg", ".jpeg", ".webp",".gif")
 PRIORITY_DIRS = ("figures", "reports", "images", "charts", "assets", "plots")
 
 API_HOST = "https://" + "api." + "github.com"
