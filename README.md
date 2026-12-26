@@ -88,12 +88,19 @@ Data Analyst and Palynologist with a strong foundation in quantitative research,
 * Engineered deduplication, **Title Case** name normalization, regex unit extraction, outlier filtering, automated `assert` validation, and **GitHub Actions** CI/CD execution.
 * [View Repository & Audit Chart →](https://github.com/philiponyango1-cloud/survey-research-data-cleaning)
 * [Inspect Cleaned Dataset (CSV) →](https://github.com/philiponyango1-cloud/survey-research-data-cleaning/blob/main/cleaned_field_survey.csv)
-### Project 8: WASH & Public Health Survey Questionnaire Analysis (50-Item Pipeline)
-End-to-end survey data engineering and epidemiological modeling pipeline featuring a 50-question KoboToolbox/ODK XLSForm, automated data quality auditing, Logistic Regression (Odds Ratios), K-Means household vulnerability clustering, and NLP text mining using **Python**, **Statsmodels**, and **Scikit-Learn**.
-* [View GitHub Repository →](https://github.com/philiponyango1-cloud/questionnaire-analysis-wash-public-health
-)
-* [View Interactive Report →](https://philiponyango1-cloud.github.io/questionnaire-analysis-wash-public-health/reports/walkthrough.html
-)
+### 8. WASH & Public Health Survey Questionnaire Analysis (50-Item Pipeline)
+
+`Python` `Statsmodels` `Scikit-Learn` `Seaborn` `KoboToolbox XLSForm` `GitHub Actions`
+
+Built an end-to-end 50-question WASH & Public Health survey pipeline transforming 500 raw household questionnaire records into verified, analysis-ready datasets and epidemiological insights.
+* Designed a KoboToolbox/ODK-compatible XLSForm (`50` items across 5 domains), automated data quality auditing, Logistic Regression (Adjusted Odds Ratios), K-Means household vulnerability clustering, and NLP text mining with GitHub Actions CI/CD execution.
+* [View GitHub Repository →](https://github.com/philiponyango1-cloud/questionnaire-analysis-wash-public-health)
+* [View Interactive Report →](https://philiponyango1-cloud.github.io/questionnaire-analysis-wash-public-health/reports/walkthrough.html)
+
+![Household Vulnerability Cluster Profile](https://raw.githubusercontent.com/philiponyango1-cloud/questionnaire-analysis-wash-public-health/main/reports/figures/03_cluster_vulnerability_heatmap.png)
+
+![Diarrhea Risk Factors Odds Ratios](https://raw.githubusercontent.com/philiponyango1-cloud/questionnaire-analysis-wash-public-health/main/reports/figures/02_diarrhea_odds_ratios.png)
+
 
 ---
 
