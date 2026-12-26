@@ -7,6 +7,9 @@ README_PATH = "README.md"
 IMG_EXTS = (".png", ".jpg", ".jpeg", ".webp")
 PRIORITY_DIRS = ("figures", "reports", "images", "charts", "assets", "plots")
 
+API_HOST = "https://" + "api." + "github.com"
+RAW_HOST = "https://" + "raw." + "githubusercontent.com"
+
 headers = {"Accept": "application/vnd.github.v3+json"}
 token = os.getenv("GITHUB_TOKEN")
 if token:
@@ -14,7 +17,7 @@ if token:
 
 def get_project_images(repo_name):
     for branch in ("main", "master"):
-        api_url = "/".join(["https://github.com", "repos", USERNAME, repo_name, "git", "trees", branch]) + "?recursive=1"
+        api_url = f"{API_HOST}/repos/{USERNAME}/{repo_name}/git/trees/{branch}?recursive=1"
         resp = requests.get(api_url, headers=headers, timeout=15)
         if resp.status_code == 200:
             tree = resp.json().get("tree", [])
@@ -39,7 +42,7 @@ def build_table(repo_name, branch, img_paths):
     width = "50%" if len(img_paths) == 2 else "80%"
     cells = []
     for idx, path in enumerate(img_paths, start=1):
-        raw_url = "/".join(["https://githubusercontent.com", USERNAME, repo_name, branch, path])
+        raw_url = f"{RAW_HOST}/{USERNAME}/{repo_name}/{branch}/{path}"
         clean_title = (
             os.path.splitext(os.path.basename(path))[0]
             .replace("_", " ")
@@ -79,12 +82,11 @@ for sec in sections:
     sec_clean = re.sub(r"<table>.*?</table>\n?", "", sec_clean, flags=re.DOTALL)
     sec_clean = re.sub(r"^!\[.*?\]\(.*?\)\n?", "", sec_clean, flags=re.MULTILINE)
 
-    repo_match = re.search(
-        rf"{USERNAME}/([a-zA-Z0-9._-]+)", sec_clean
-    )
+    repo_match = re.search(rf"{USERNAME}/([a-zA-Z0-9._-]+)", sec_clean)
     if repo_match:
         repo_name = repo_match.group(1)
         branch, imgs = get_project_images(repo_name)
+        print(f"Repo: {repo_name} -> found {len(imgs)} image(s): {imgs}")
         if imgs:
             grid_html = build_table(repo_name, branch, imgs)
             if "\n---" in sec_clean:
