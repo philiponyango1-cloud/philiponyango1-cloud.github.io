@@ -56,6 +56,20 @@ Data Analyst and Palynologist with a strong foundation in quantitative research,
 * [Launch Live Dashboard →](https://philiponyango1-cloud.github.io/pharmacy-live-dashboard/)
 * [View Repository on GitHub →](https://github.com/philiponyango1-cloud/pharmacy-live-dashboard)
 
+<!-- AUTO-GRID-START -->
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/pharmacy-live-dashboard/main/pharmacy_live_dashboard_corrected-1.gif" alt="Pharmacy Live Dashboard Corrected 1" width="100%">
+      <br><sub><b>Figure 1:</b> Pharmacy Live Dashboard Corrected 1</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/pharmacy-live-dashboard/main/Screenshot_20261226_221035.jpg" alt="Screenshot 20261226 221035" width="100%">
+      <br><sub><b>Figure 2:</b> Screenshot 20261226 221035</sub>
+    </td>
+  </tr>
+</table>
+<!-- AUTO-GRID-END -->
 
 ### 2. Power BI Sales Performance Analytics
 `Power BI` `DAX` `Data Visualization` `Business Intelligence`
@@ -193,6 +207,8 @@ Built an end-to-end 50-question WASH & Public Health survey pipeline transformin
 * Designed a KoboToolbox/ODK-compatible XLSForm (`50` items across 5 domains), automated data quality auditing, Logistic Regression (Adjusted Odds Ratios), K-Means household vulnerability clustering, and NLP text mining with GitHub Actions CI/CD execution.
 * [View GitHub Repository →](https://github.com/philiponyango1-cloud/questionnaire-analysis-wash-public-health)
 * [View Interactive Report →](https://philiponyango1-cloud.github.io/questionnaire-analysis-wash-public-health/reports/walkthrough.html)
+
+
 
 
 
