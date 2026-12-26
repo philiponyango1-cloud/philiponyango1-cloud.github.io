@@ -28,6 +28,11 @@ Data Analyst and Palynologist with a strong foundation in quantitative research,
 * **Data Visualization & BI:** Power BI, Tableau, OriginLab, Matplotlib, Seaborn, ggplot2
 * **Databases & Data Management:** SQL, Microsoft Excel (Advanced), Data Cleaning & ETL
 * **Analytical & Research Methods:** Statistical Modeling, RFM & Customer Segmentation, Hypothesis Testing, Multivariate Analysis, Time Series Forecasting, Financial & Workforce Analytics, Palynological & Botanical Data Analysis
+  
+## Core Technical Stack & Analytical Tools
+<!-- AUTO-SKILLS-START -->
+<!-- AUTO-SKILLS-END -->
+
 
 ---
 
