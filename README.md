@@ -38,9 +38,6 @@ Data Analyst and Palynologist with a strong foundation in quantitative research,
 * **Additional Domain & Analytical Tools:** `DAX` `Data Visualization` `Business Intelligence` `Data Cleaning` `Financial Analysis` `Statistical Modeling` `People Analytics` `Data Quality & ETL`
 <!-- AUTO-SKILLS-END -->
 
-
----
-
 ---
 
 ## Projects
