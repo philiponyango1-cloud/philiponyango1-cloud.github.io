@@ -20,9 +20,6 @@ Data Analyst and Palynologist with a strong foundation in quantitative research,
 
 ---
 
-
----
-
 ## Skills & Tools
 * **Programming & Statistical Computing:** Python (Pandas, NumPy, SciPy, Scikit-Learn), R
 * **Data Visualization & BI:** Power BI, Tableau, OriginLab, Matplotlib, Seaborn, ggplot2
