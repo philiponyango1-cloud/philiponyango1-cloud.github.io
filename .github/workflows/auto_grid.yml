@@ -1,33 +1,40 @@
-name: Auto-Format Portfolio Chart Grids
+name: Auto-Sync Grids, Skills & Private Upwork Pack
 on:
   push:
     branches: [ main ]
     paths:
       - 'README.md'
-      - 'scripts/update_portfolio_grids.py'
+      - 'scripts/*.py'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  update-grids:
+  sync-portfolio:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Scan repositories and update README grids
+      - name: Run grid builder, skills aggregator, and Upwork exporter
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           pip install requests
           python scripts/update_portfolio_grids.py
-      - name: Commit updated README.md
+          python scripts/sync_skills_and_upwork.py
+      - name: Commit updated README.md only
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@https://github.com"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
           git add README.md
-          git diff --staged --quiet || git commit -m "Auto-format 2-column chart grids across all portfolio projects"
+          git diff --staged --quiet || git commit -m "Auto-sync 2-column grids and master skills"
           git push
+      - name: Upload private Upwork Portfolio Pack ZIP
+        uses: actions/upload-artifact@v4
+        with:
+          name: upwork-portfolio-pack
+          path: upwork_portfolio_pack/
+          retention-days: 90
