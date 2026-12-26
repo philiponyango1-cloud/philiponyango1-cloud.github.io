@@ -39,36 +39,43 @@ Data Analyst and Palynologist with a strong foundation in quantitative research,
 ---
 
 ## Projects
+### 1. Pharmacy Live POS & Inventory Dashboard
+`JavaScript` `Chart.js` `HTML5/CSS3` `GitHub Pages` `Healthcare & Retail Operations`
+* Built a real-time 3-branch pharmacy operations dashboard tracking live **Kshs** sales telemetry across **CBD**, **Westgate**, and **Kilimani**.
+* Engineered automated **10-pack reorder alerts**, 1-click inter-branch stock dispatches, and timestamped CSV procurement exports.
+* [Launch Live Dashboard →](https://philiponyango1-cloud.github.io/pharmacy-live-dashboard/)
+* [View Repository on GitHub →](https://github.com/philiponyango1-cloud/pharmacy-live-dashboard)
 
-### 1. Power BI Sales Performance Analytics
+
+### 2. Power BI Sales Performance Analytics
 `Power BI` `DAX` `Data Visualization` `Business Intelligence`
 * Designed interactive Power BI dashboards tracking revenue growth, regional sales trends, and product category performance.
 * Built DAX measures for YoY growth, profit margins, and KPI target variance.
 * Delivered executive-ready visual reports to support commercial decision-making.
 * [View Repository on GitHub →](https://github.com/philiponyango1-cloud/portfolio1-power-bi-sales-performance)
 
-### 2. SQL Retail Customer Analytics
+### 3. SQL Retail Customer Analytics
 `SQL` `Data Cleaning` `Cohort Analysis` `Customer Insights`
 * Queried and aggregated multi-table retail transaction databases using complex joins, CTEs, and window functions.
 * Analyzed purchasing frequency, basket size, and customer retention cohorts.
 * Translated SQL query outputs into actionable recommendations for customer engagement.
 * [View Repository on GitHub →](https://github.com/philiponyango1-cloud/portfolio2-sql-retail-customer-analytics)
 
-### 3. Retail Customer Analytics (Python)
+### 4. Retail Customer Analytics (Python)
 `Python` `Pandas` `Matplotlib` `RFM Analysis` `Customer Segmentation`
 * Conducted end-to-end data cleaning, exploratory data analysis (EDA), and RFM segmentation on retail customer data.
 * Identified high-value customer segments and churn-risk profiles using Python.
 * Built visual summaries and an executive dashboard highlighting retention opportunities.
 * [View Repository on GitHub →](https://github.com/philiponyango1-cloud/portfolio3-retail-customer-analytics)
 
-### 4. Financial Performance & Profitability Analytics
+### 5. Financial Performance & Profitability Analytics
 `Financial Analysis` `Python / Excel` `Profitability Modeling` `KPI Tracking`
 * Evaluated revenue streams, operating expenses, gross margins, and net profitability across business units.
 * Performed variance analysis and cost-driver breakdowns to pinpoint margin improvement levers.
 * Summarized financial health indicators into clear management visuals.
 * [View Repository on GitHub →](https://github.com/philiponyango1-cloud/portfolio4-financial-performance-profitability-analytics)
 
-### 5. HR Workforce Analytics
+### 6. HR Workforce Analytics
 `Python` `Statistical Modeling` `People Analytics` `Data Visualization`
 * Investigated employee turnover, retention patterns, and workforce demographics across staff records.
 * Applied statistical analysis in Python to identify key drivers of employee attrition.
