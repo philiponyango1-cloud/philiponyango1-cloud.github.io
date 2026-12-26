@@ -31,6 +31,11 @@ Data Analyst and Palynologist with a strong foundation in quantitative research,
   
 ## Core Technical Stack & Analytical Tools
 <!-- AUTO-SKILLS-START -->
+* **Languages & Data Wrangling:** `JavaScript` `Chart.js` `Healthcare & Retail Operations` `Power BI` `SQL` `Cohort Analysis` `Customer Insights` `Python` `Pandas` `RFM Analysis` `Customer Segmentation` `Python / Excel` `Profitability Modeling` `KPI Tracking` `NumPy` `assert` `Scikit-Learn` `Seaborn` `KoboToolbox XLSForm`
+* **Statistical Modeling & ML:** `Statsmodels`
+* **Data Visualization & BI:** `Matplotlib`
+* **Survey Engineering & Automation:** `HTML5/CSS3` `GitHub Pages` `GitHub Actions`
+* **Additional Domain & Analytical Tools:** `DAX` `Data Visualization` `Business Intelligence` `Data Cleaning` `Financial Analysis` `Statistical Modeling` `People Analytics` `Data Quality & ETL`
 <!-- AUTO-SKILLS-END -->
 
 
@@ -188,6 +193,8 @@ Built an end-to-end 50-question WASH & Public Health survey pipeline transformin
 * Designed a KoboToolbox/ODK-compatible XLSForm (`50` items across 5 domains), automated data quality auditing, Logistic Regression (Adjusted Odds Ratios), K-Means household vulnerability clustering, and NLP text mining with GitHub Actions CI/CD execution.
 * [View GitHub Repository →](https://github.com/philiponyango1-cloud/questionnaire-analysis-wash-public-health)
 * [View Interactive Report →](https://philiponyango1-cloud.github.io/questionnaire-analysis-wash-public-health/reports/walkthrough.html)
+
+
 
 
 
