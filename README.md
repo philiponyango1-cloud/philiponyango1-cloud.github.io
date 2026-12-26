@@ -88,7 +88,7 @@ Data Analyst and Palynologist with a strong foundation in quantitative research,
 * Engineered deduplication, **Title Case** name normalization, regex unit extraction, outlier filtering, automated `assert` validation, and **GitHub Actions** CI/CD execution.
 * [View Repository & Audit Chart →](https://github.com/philiponyango1-cloud/survey-research-data-cleaning)
 * [Inspect Cleaned Dataset (CSV) →](https://github.com/philiponyango1-cloud/survey-research-data-cleaning/blob/main/cleaned_field_survey.csv)
-### Project 7: WASH & Public Health Survey Questionnaire Analysis (50-Item Pipeline)
+### Project 8: WASH & Public Health Survey Questionnaire Analysis (50-Item Pipeline)
 End-to-end survey data engineering and epidemiological modeling pipeline featuring a 50-question KoboToolbox/ODK XLSForm, automated data quality auditing, Logistic Regression (Odds Ratios), K-Means household vulnerability clustering, and NLP text mining using **Python**, **Statsmodels**, and **Scikit-Learn**.
 * [View GitHub Repository →](https://github.com/philiponyango1-cloud/questionnaire-analysis-wash-public-health
 )
