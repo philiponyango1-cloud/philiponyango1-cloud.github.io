@@ -82,6 +82,12 @@ Data Analyst and Palynologist with a strong foundation in quantitative research,
 * Created visual workforce reports to guide HR retention and planning strategies.
 * [View Repository on GitHub →](https://github.com/philiponyango1-cloud/portfolio5-hr-workforce-analytics)
 
+### 7. Field Survey & Research Data Cleaning Pipeline
+`Python` `pandas` `NumPy` `Matplotlib` `GitHub Actions` `Data Quality & ETL`
+* Built an end-to-end automated **Python (pandas)** cleaning pipeline transforming **1,060 raw field survey records** into **1,000 verified, analysis-ready rows**.
+* Engineered deduplication, **Title Case** name normalization, regex unit extraction, outlier filtering, automated `assert` validation, and **GitHub Actions** CI/CD execution.
+* [View Repository & Audit Chart →](https://github.com/philiponyango1-cloud/survey-research-data-cleaning)
+* [Inspect Cleaned Dataset (CSV) →](https://github.com/philiponyango1-cloud/survey-research-data-cleaning/blob/main/cleaned_field_survey.csv) 
 ---
 
 ## Contact & Cross-Portfolio Links
