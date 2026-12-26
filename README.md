@@ -97,9 +97,7 @@ Built an end-to-end 50-question WASH & Public Health survey pipeline transformin
 * [View GitHub Repository →](https://github.com/philiponyango1-cloud/questionnaire-analysis-wash-public-health)
 * [View Interactive Report →](https://philiponyango1-cloud.github.io/questionnaire-analysis-wash-public-health/reports/walkthrough.html)
 
-![Household Vulnerability Cluster Profile](https://raw.githubusercontent.com/philiponyango1-cloud/questionnaire-analysis-wash-public-health/main/reports/figures/03_cluster_vulnerability_heatmap.png)
 
-![Diarrhea Risk Factors Odds Ratios](https://raw.githubusercontent.com/philiponyango1-cloud/questionnaire-analysis-wash-public-health/main/reports/figures/02_diarrhea_odds_ratios.png)
 
 
 ---
