@@ -1,0 +1,33 @@
+name: Auto-Format Portfolio Chart Grids
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'README.md'
+      - 'scripts/update_portfolio_grids.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-grids:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Scan repositories and update README grids
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          pip install requests
+          python scripts/update_portfolio_grids.py
+      - name: Commit updated README.md
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add README.md
+          git diff --staged --quiet || git commit -m "Auto-format 2-column chart grids across all portfolio projects"
+          git push
