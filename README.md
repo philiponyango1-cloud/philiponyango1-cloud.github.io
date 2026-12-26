@@ -2,7 +2,7 @@
 
 # **Dr. Philip O. Onyango, PhD**
 ### Data Analytics and Research Portfolio
-**BSc (Chemistry & Botany) • MSc • PhD (Botany–Palynology)**  
+**BSc • MSc • PhD**  
 *Data Analyst | Researcher | Scientific Data Analyst | Palynologist*
 
 Data Analyst and Palynologist with a strong foundation in quantitative research, statistical modeling, and exploratory data analysis. Experienced in translating complex biological, environmental, and business datasets into actionable insights.
@@ -40,11 +40,6 @@ Data Analyst and Palynologist with a strong foundation in quantitative research,
 
 
 ---
-
-## Education
-* **PhD in Botany (Palynology)** — Maseno University, Kenya
-* **MSc in Botany** — Maseno University, Kenya
-* **BSc in Chemistry and Botany** — Maseno University, Kenya
 
 ---
 
