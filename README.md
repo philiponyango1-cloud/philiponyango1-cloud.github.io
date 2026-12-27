@@ -197,15 +197,41 @@ Built an end-to-end 50-question WASH & Public Health survey pipeline transformin
 * [View GitHub Repository →](https://github.com/philiponyango1-cloud/questionnaire-analysis-wash-public-health)
 * [View Interactive Report →](https://philiponyango1-cloud.github.io/questionnaire-analysis-wash-public-health/reports/walkthrough.html)
 
+<!-- AUTO-GRID-START -->
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/questionnaire-analysis-wash-public-health/main/reports/figures/01_likert_diverging_bars.png" alt="Likert Diverging Bars" width="100%">
+      <br><sub><b>Figure 1:</b> Likert Diverging Bars</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/questionnaire-analysis-wash-public-health/main/reports/figures/02_diarrhea_odds_ratios.png" alt="Diarrhea Odds Ratios" width="100%">
+      <br><sub><b>Figure 2:</b> Diarrhea Odds Ratios</sub>
+    </td>
+  </tr>
+</table>
+<!-- AUTO-GRID-END -->
+
 ### 9. Bank Customer Churn Modeling & Automated Pipeline
 **Tech Stack:** Python • Scikit-Learn • Pandas • Matplotlib • GitHub Actions
 
 An end-to-end machine learning pipeline that identifies key drivers of retail banking attrition and predicts high-risk customers using a class-balanced Random Forest classifier, fully automated via GitHub Actions CI/CD.
 
-![Bank Customer Churn Model Evaluation](https://raw.githubusercontent.com/philiponyango1-cloud/bank-customer-churn-modeling/main/outputs/churn_model_evaluation.png)
 
 * **[View Repository & Source Code →](https://github.com/philiponyango1-cloud/bank-customer-churn-modeling)**
   
+
+
+<!-- AUTO-GRID-START -->
+<table>
+  <tr>
+    <td width="80%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/bank-customer-churn-modeling/main/outputs/churn_model_evaluation.png" alt="Churn Model Evaluation" width="100%">
+      <br><sub><b>Figure 1:</b> Churn Model Evaluation</sub>
+    </td>
+  </tr>
+</table>
+<!-- AUTO-GRID-END -->
 
 ---
 
@@ -224,20 +250,6 @@ An end-to-end machine learning pipeline that identifies key drivers of retail ba
 
 
 
-<!-- AUTO-GRID-START -->
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/questionnaire-analysis-wash-public-health/main/reports/figures/01_likert_diverging_bars.png" alt="Likert Diverging Bars" width="100%">
-      <br><sub><b>Figure 1:</b> Likert Diverging Bars</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/questionnaire-analysis-wash-public-health/main/reports/figures/02_diarrhea_odds_ratios.png" alt="Diarrhea Odds Ratios" width="100%">
-      <br><sub><b>Figure 2:</b> Diarrhea Odds Ratios</sub>
-    </td>
-  </tr>
-</table>
-<!-- AUTO-GRID-END -->
 
 ---
 
