@@ -197,6 +197,17 @@ Built an end-to-end 50-question WASH & Public Health survey pipeline transformin
 * [View GitHub Repository →](https://github.com/philiponyango1-cloud/questionnaire-analysis-wash-public-health)
 * [View Interactive Report →](https://philiponyango1-cloud.github.io/questionnaire-analysis-wash-public-health/reports/walkthrough.html)
 
+### 9. Bank Customer Churn Modeling & Automated Pipeline
+**Tech Stack:** Python • Scikit-Learn • Pandas • Matplotlib • GitHub Actions
+
+An end-to-end machine learning pipeline that identifies key drivers of retail banking attrition and predicts high-risk customers using a class-balanced Random Forest classifier, fully automated via GitHub Actions CI/CD.
+
+![Bank Customer Churn Model Evaluation](https://raw.githubusercontent.com/philiponyango1-cloud/bank-customer-churn-modeling/main/outputs/churn_model_evaluation.png)
+
+* **[View Repository & Source Code →](https://github.com/philiponyango1-cloud/bank-customer-churn-modeling)**
+  
+
+---
 
 
 
