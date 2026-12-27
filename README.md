@@ -213,7 +213,8 @@ Built an end-to-end 50-question WASH & Public Health survey pipeline transformin
 <!-- AUTO-GRID-END -->
 
 ### 9. Bank Customer Churn Modeling & Automated Pipeline
-**Tech Stack:** Python • Scikit-Learn • Pandas • Matplotlib • GitHub Actions
+`Python` `Scikit-Learn` `Pandas` `Matplotlib` `GitHub Actions`
+
 
 An end-to-end machine learning pipeline that identifies key drivers of retail banking attrition and predicts high-risk customers using a class-balanced Random Forest classifier, fully automated via GitHub Actions CI/CD.
 
