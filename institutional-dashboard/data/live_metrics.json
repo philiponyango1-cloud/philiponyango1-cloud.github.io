@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-28 08:32 EAT",
+  "last_updated": "2026-12-28 18:57 EAT",
   "kpis": {
-    "active_beneficiaries": 1504,
-    "compliance_rate": "98.4%",
-    "pending_approvals": 6
+    "active_beneficiaries": 1455,
+    "compliance_rate": "99.1%",
+    "pending_approvals": 10
   },
   "departments": [
     "Operations",
@@ -13,12 +13,11 @@
   ],
   "budget_utilization": [
     82,
-    90,
-    79,
-    90
+    66,
+    91,
+    79
   ],
   "alerts": [
-    "Finance & Grants budget utilization is at 90% (Threshold: 85%)",
-    "Administration budget utilization is at 90% (Threshold: 85%)"
+    "Field Programs budget utilization is at 91% (Threshold: 85%)"
   ]
 }
