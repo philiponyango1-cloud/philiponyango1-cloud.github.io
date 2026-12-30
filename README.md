@@ -28,11 +28,11 @@ Data Analyst and Palynologist with a strong foundation in quantitative research,
   
 ## Core Technical Stack & Analytical Tools
 <!-- AUTO-SKILLS-START -->
-* **Languages & Data Wrangling:** `JavaScript` `Chart.js` `Healthcare & Retail Operations` `Power BI` `SQL` `Cohort Analysis` `Customer Insights` `Python` `Pandas` `RFM Analysis` `Customer Segmentation` `Python / Excel` `Profitability Modeling` `KPI Tracking` `NumPy` `assert` `Scikit-Learn` `Seaborn` `KoboToolbox XLSForm`
+* **Languages & Data Wrangling:** `JavaScript` `Chart.js` `Healthcare & Retail Operations` `Power BI` `SQL` `Cohort Analysis` `Customer Insights` `Python` `Pandas` `RFM Analysis` `Customer Segmentation` `Python / Excel` `Profitability Modeling` `KPI Tracking` `NumPy` `assert` `Scikit-Learn` `Seaborn` `KoboToolbox XLSForm` `DNSPython` `Lead Scoring`
 * **Statistical Modeling & ML:** `Statsmodels`
 * **Data Visualization & BI:** `Matplotlib`
 * **Survey Engineering & Automation:** `HTML5/CSS3` `GitHub Pages` `GitHub Actions`
-* **Additional Domain & Analytical Tools:** `DAX` `Data Visualization` `Business Intelligence` `Data Cleaning` `Financial Analysis` `Statistical Modeling` `People Analytics` `Data Quality & ETL`
+* **Additional Domain & Analytical Tools:** `DAX` `Data Visualization` `Business Intelligence` `Data Cleaning` `Financial Analysis` `Statistical Modeling` `People Analytics` `Data Quality & ETL` `BeautifulSoup` `+1` `+254` `0–100`
 <!-- AUTO-SKILLS-END -->
 
 ---
@@ -221,6 +221,8 @@ An end-to-end machine learning pipeline that identifies key drivers of retail ba
 
 * **[View Repository & Source Code →](https://github.com/philiponyango1-cloud/bank-customer-churn-modeling)**
   
+
+
 
 
 
