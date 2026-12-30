@@ -247,6 +247,14 @@ An end-to-end machine learning pipeline that identifies key drivers of retail ba
 
 * **Business Impact:** Eliminates manual spreadsheet cleaning and email bounce rates by automatically extracting public business listings, verifying live DNS MX mail servers, standardizing international (`+1` / `+254`) phone numbers, deduplicating records, and ranking B2B prospects (`0–100`) on a daily schedule via GitHub Actions.
 * **Live Links:** [View Source Code](https://github.com/philiponyango1-cloud/automated-lead-generation) · [Inspect Automated Output CSV](https://github.com/philiponyango1-cloud/automated-lead-generation/blob/main/data/cleaned_leads.csv) · [View GitHub Actions](https://github.com/philiponyango1-cloud/automated-lead-generation/actions)
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/philiponyango1-cloud/automated-lead-generation/main/outputs/lead_cleaning_summary.png" alt="Before and After Lead Cleaning Summary" width="100%">
+      <br><sub><b>Figure 1:</b> Before vs. After Lead Cleaning Funnel &amp; Lead Quality Scores</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
