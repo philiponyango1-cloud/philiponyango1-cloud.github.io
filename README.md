@@ -239,11 +239,15 @@ An end-to-end machine learning pipeline that identifies key drivers of retail ba
 <!-- AUTO-GRID-END -->
 
 ---
+
 ### 10. Automated B2B Lead Generation & Enrichment Pipeline
 `Python` `Pandas` `DNSPython` `BeautifulSoup` `GitHub Actions` `Lead Scoring`
 
 * **Business Impact:** Eliminates manual spreadsheet cleaning and email bounce rates by automatically extracting public business listings, verifying live DNS MX mail servers, standardizing international (`+1` / `+254`) phone numbers, deduplicating records, and ranking B2B prospects (`0–100`) on a daily schedule via GitHub Actions.
-* **Live Links:** [View Source Code](https://github.com) · [Inspect Automated Output CSV](https://github.com) · [View GitHub Actions](https://github.com)
+* **Live Links:** [View Source Code](https://github.com/philiponyango1-cloud/automated-lead-generation) · [Inspect Automated Output CSV](https://github.com/philiponyango1-cloud/automated-lead-generation/blob/main/data/cleaned_leads.csv) · [View GitHub Actions](https://github.com/philiponyango1-cloud/automated-lead-generation/actions)
+
+---
+
 
 ---
 
