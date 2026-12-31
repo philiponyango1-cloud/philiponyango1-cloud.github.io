@@ -264,6 +264,23 @@ An end-to-end machine learning pipeline that identifies key drivers of retail ba
 
 ---
 
+### 11. GIS Spatial Analysis: Water Catchment & Disease Hotspot Mapping (Kisumu Basin)
+
+`Python` `GeoPandas` `Folium / Leaflet.js` `UTM Zone 36S (EPSG:32736)` `Getis-Ord Gi*` `GitHub Actions`
+
+* **Spatial Accessibility & Catchment Buffering:** Reprojected WGS84 (`EPSG:4326`) GPS coordinates for 300 households and 26 water/health facilities into projected metric **UTM Zone 36S (`EPSG:32736`)**, generating **1,000m Euclidean service buffers** to identify underserved households (`>1km` from functional water points).
+* **Disease Hotspot & Autocorrelation Modeling:** Computed local **Getis-Ord Gi\*** spatial hotspot Z-scores across a 1,200m bandwidth to isolate statistically significant (`95% CI`) 14-day diarrhea clusters across six Kisumu sub-counties.
+* **Interactive Web GIS & Automated CI/CD:** Exported standard `GeoJSON` layers, statistical audit charts, and a live multi-layer `Folium` / Leaflet.js web map automated via GitHub Actions.
+* [Launch Live Interactive Map →](https://github.io)
+* [View Repository on GitHub →](https://github.com)
+
+| | |
+| :---: | :---: |
+| <img src="https://githubusercontent.com" width="100%"> | <img src="https://githubusercontent.com" width="100%"> |
+| *Figure 1: Kisumu Basin Spatial WASH & Accessibility Audit* | *Figure 2: Water Catchment Distance vs. Diarrhea Incidence* |
+
+---
+
 
 ---
 
