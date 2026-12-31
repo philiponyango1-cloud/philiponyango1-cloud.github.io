@@ -287,12 +287,12 @@ An end-to-end machine learning pipeline that identifies key drivers of retail ba
 * **Spatial Accessibility & Catchment Buffering:** Reprojected WGS84 (`EPSG:4326`) GPS coordinates for 300 households and 26 water/health facilities into projected metric **UTM Zone 36S (`EPSG:32736`)**, generating **1,000m Euclidean service buffers** to identify underserved households (`>1km` from functional water points).
 * **Disease Hotspot & Autocorrelation Modeling:** Computed local **Getis-Ord Gi\*** spatial hotspot Z-scores across a 1,200m bandwidth to isolate statistically significant (`95% CI`) 14-day diarrhea clusters across six Kisumu sub-counties.
 * **Interactive Web GIS & Automated CI/CD:** Exported standard `GeoJSON` layers, statistical audit charts, and a live multi-layer `Folium` / Leaflet.js web map automated via GitHub Actions.
-* [Launch Live Interactive Map →](https://github.io)
-* [View Repository on GitHub →](https://github.com)
+* [Launch Live Interactive Map →](https://philiponyango1-cloud.github.io/gis-spatial-wash-kisumu)
+* [View Repository on GitHub →](https://github.com/philiponyango1-cloud/gis-spatial-wash-kisumu)
 
 | | |
 | :---: | :---: |
-| <img src="https://githubusercontent.com" width="100%"> | <img src="https://githubusercontent.com" width="100%"> |
+| <img src="https://raw.githubusercontent.com/philiponyango1-cloud/gis-spatial-wash-kisumu/main/outputs/Screenshot_20270101_012457.jpg" width="100%"> | <img src="https://raw.githubusercontent.com/philiponyango1-cloud/gis-spatial-wash-kisumu/main/outputs/kisumu_gis_spatial_summary.png" width="100%"> |
 | *Figure 1: Interactive Kisumu Basin WASH & Catchment GIS Map* | *Figure 2: Water Catchment Distance vs. Diarrhea Incidence* |
 
 
