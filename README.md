@@ -28,11 +28,11 @@ Data Analyst and Palynologist with a strong foundation in quantitative research,
   
 ## Core Technical Stack & Analytical Tools
 <!-- AUTO-SKILLS-START -->
-* **Languages & Data Wrangling:** `JavaScript` `Chart.js` `Healthcare & Retail Operations` `Power BI` `SQL` `Cohort Analysis` `Customer Insights` `Python` `Pandas` `RFM Analysis` `Customer Segmentation` `Python / Excel` `Profitability Modeling` `KPI Tracking` `NumPy` `assert` `Scikit-Learn` `Seaborn` `KoboToolbox XLSForm` `DNSPython` `Lead Scoring`
+* **Languages & Data Wrangling:** `JavaScript` `Chart.js` `Healthcare & Retail Operations` `Power BI` `SQL` `Cohort Analysis` `Customer Insights` `Python` `Pandas` `RFM Analysis` `Customer Segmentation` `Python / Excel` `Profitability Modeling` `KPI Tracking` `NumPy` `assert` `Scikit-Learn` `Seaborn` `KoboToolbox XLSForm` `DNSPython` `Lead Scoring` `GeoPandas` `Getis-Ord Gi*`
 * **Statistical Modeling & ML:** `Statsmodels`
 * **Data Visualization & BI:** `Matplotlib`
 * **Survey Engineering & Automation:** `HTML5/CSS3` `GitHub Pages` `GitHub Actions`
-* **Additional Domain & Analytical Tools:** `DAX` `Data Visualization` `Business Intelligence` `Data Cleaning` `Financial Analysis` `Statistical Modeling` `People Analytics` `Data Quality & ETL` `BeautifulSoup` `+1` `+254` `0–100`
+* **Additional Domain & Analytical Tools:** `DAX` `Data Visualization` `Business Intelligence` `Data Cleaning` `Financial Analysis` `Statistical Modeling` `People Analytics` `Data Quality & ETL` `BeautifulSoup` `+1` `+254` `0–100` `Folium / Leaflet.js` `UTM Zone 36S (EPSG:32736)` `EPSG:4326` `EPSG:32736` `>1km` `95% CI` `GeoJSON` `Folium`
 <!-- AUTO-SKILLS-END -->
 
 ---
@@ -231,6 +231,8 @@ An end-to-end machine learning pipeline that identifies key drivers of retail ba
 
 
 
+
+
 <!-- AUTO-GRID-START -->
 <table>
   <tr>
@@ -249,6 +251,8 @@ An end-to-end machine learning pipeline that identifies key drivers of retail ba
 
 * **Business Impact:** Eliminates manual spreadsheet cleaning and email bounce rates by automatically extracting public business listings, verifying live DNS MX mail servers, standardizing international (`+1` / `+254`) phone numbers, deduplicating records, and ranking B2B prospects (`0–100`) on a daily schedule via GitHub Actions.
 * **Live Links:** [View Source Code](https://github.com/philiponyango1-cloud/automated-lead-generation) · [Inspect Automated Output CSV](https://github.com/philiponyango1-cloud/automated-lead-generation/blob/main/data/cleaned_leads.csv) · [View GitHub Actions](https://github.com/philiponyango1-cloud/automated-lead-generation/actions)
+
+
 
 
 <!-- AUTO-GRID-START -->
