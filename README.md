@@ -283,6 +283,9 @@ An end-to-end machine learning pipeline that identifies key drivers of retail ba
 | <img src="https://githubusercontent.com" width="100%"> | <img src="https://githubusercontent.com" width="100%"> |
 | *Figure 1: Kisumu Basin Spatial WASH & Accessibility Audit* | *Figure 2: Water Catchment Distance vs. Diarrhea Incidence* |
 
+
+
+
 ---
 
 
