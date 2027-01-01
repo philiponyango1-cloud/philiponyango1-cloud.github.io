@@ -241,6 +241,8 @@ An end-to-end machine learning pipeline that identifies key drivers of retail ba
 
 
 
+
+
 <!-- AUTO-GRID-START -->
 <table>
   <tr>
@@ -259,6 +261,8 @@ An end-to-end machine learning pipeline that identifies key drivers of retail ba
 
 * **Business Impact:** Eliminates manual spreadsheet cleaning and email bounce rates by automatically extracting public business listings, verifying live DNS MX mail servers, standardizing international (`+1` / `+254`) phone numbers, deduplicating records, and ranking B2B prospects (`0–100`) on a daily schedule via GitHub Actions.
 * **Live Links:** [View Source Code](https://github.com/philiponyango1-cloud/automated-lead-generation) · [Inspect Automated Output CSV](https://github.com/philiponyango1-cloud/automated-lead-generation/blob/main/data/cleaned_leads.csv) · [View GitHub Actions](https://github.com/philiponyango1-cloud/automated-lead-generation/actions)
+
+
 
 
 
@@ -294,6 +298,8 @@ An end-to-end machine learning pipeline that identifies key drivers of retail ba
 * [Launch Live Interactive Map →](https://philiponyango1-cloud.github.io/gis-spatial-wash-kisumu)
 * [View Repository on GitHub →](https://github.com/philiponyango1-cloud/gis-spatial-wash-kisumu)
 
+
+
 <!-- AUTO-GRID-START -->
 <table>
   <tr>
@@ -303,7 +309,7 @@ An end-to-end machine learning pipeline that identifies key drivers of retail ba
     </td>
     <td width="50%" align="center" valign="top">
       <img src="https://raw.githubusercontent.com/philiponyango1-cloud/gis-spatial-wash-kisumu/main/outputs/Screenshot_20270101_012457.jpg" alt="Screenshot 20270101 012457" width="100%">
-      <br><sub><b>Figure 2:</b> Interactive Kisumu Basin WASH & Catchment GIS Map</sub>
+      <br><sub><b>Figure 2:</b> Screenshot 20270101 012457</sub>
     </td>
   </tr>
 </table>
