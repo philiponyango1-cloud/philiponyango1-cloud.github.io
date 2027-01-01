@@ -1,9 +1,9 @@
 {
-  "last_updated": "2027-01-01 02:17 EAT",
+  "last_updated": "2027-01-01 08:59 EAT",
   "kpis": {
-    "active_beneficiaries": 1515,
-    "compliance_rate": "95.2%",
-    "pending_approvals": 18
+    "active_beneficiaries": 1495,
+    "compliance_rate": "94.6%",
+    "pending_approvals": 16
   },
   "departments": [
     "Operations",
@@ -12,10 +12,10 @@
     "Administration"
   ],
   "budget_utilization": [
-    67,
-    76,
-    72,
-    67
+    70,
+    65,
+    63,
+    83
   ],
   "alerts": [
     "All departments operating within normal budget thresholds."
