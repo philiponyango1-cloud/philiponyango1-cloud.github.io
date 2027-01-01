@@ -294,17 +294,6 @@ An end-to-end machine learning pipeline that identifies key drivers of retail ba
 * [Launch Live Interactive Map →](https://philiponyango1-cloud.github.io/gis-spatial-wash-kisumu)
 * [View Repository on GitHub →](https://github.com/philiponyango1-cloud/gis-spatial-wash-kisumu)
 
-| | |
-| :---: | :---: |
-| <img src="https://raw.githubusercontent.com/philiponyango1-cloud/gis-spatial-wash-kisumu/main/outputs/Screenshot_20270101_012457.jpg" width="100%"> | <img src="https://raw.githubusercontent.com/philiponyango1-cloud/gis-spatial-wash-kisumu/main/outputs/kisumu_gis_spatial_summary.png" width="100%"> |
-| *Figure 1: Interactive Kisumu Basin WASH & Catchment GIS Map* | *Figure 2: Water Catchment Distance vs. Diarrhea Incidence* |
-
-
-
-
-
-
-
 <!-- AUTO-GRID-START -->
 <table>
   <tr>
@@ -314,32 +303,11 @@ An end-to-end machine learning pipeline that identifies key drivers of retail ba
     </td>
     <td width="50%" align="center" valign="top">
       <img src="https://raw.githubusercontent.com/philiponyango1-cloud/gis-spatial-wash-kisumu/main/outputs/Screenshot_20270101_012457.jpg" alt="Screenshot 20270101 012457" width="100%">
-      <br><sub><b>Figure 2:</b> Screenshot 20270101 012457</sub>
+      <br><sub><b>Figure 2:</b> Interactive Kisumu Basin WASH & Catchment GIS Map</sub>
     </td>
   </tr>
 </table>
 <!-- AUTO-GRID-END -->
-
----
-
-
----
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ---
 
